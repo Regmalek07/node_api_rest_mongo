@@ -1,0 +1,20 @@
+{
+  "name": "proyecto-node-crud",
+  "version": "0.0.1",
+  "description": "Haremos un CRUD con NodeJS y MongoDB",
+  "license": "ISC",
+  "author": "Malek",
+  "type": "commonjs",
+  "main": "crs/app.js",
+  "scripts": {
+    "star": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
